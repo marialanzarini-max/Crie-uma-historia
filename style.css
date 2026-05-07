@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(7, 57, 7);
+    color: white;
+    font-family:font-family: "Whereas recognition of the in",sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+
+button {
+    background-color: rgb(95, 169, 21);
+    color: white;
+    font-family:font-family: "Whereas recognition of the in",sans-serif;
+}
